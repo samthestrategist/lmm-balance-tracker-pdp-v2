@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balance Tracker™ Smart Body Composition Scale | No Subscriptions | Little Miss Mineral</title>
+<meta name="description" content="See your body's full story — body fat %, muscle mass, visceral fat & 10 more metrics. Dual-frequency BIA. No subscriptions. Designed for women 40+. 60-day guarantee.">
+<meta property="og:title" content="Balance Tracker™ — See Your Body's Story. Not Just a Number.">
+<meta property="og:description" content="13 body composition metrics. Dual-frequency BIA. No subscriptions. No data sharing. Designed for women navigating hormonal change. From $66.75.">
+<meta property="og:type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--bg-primary:#FCFCF7;--bg-dark:#000;--bg-dark-alt:#111;--bg-card:#F5F5F0;--bg-accent:#49C5B6;
+--text-primary:#000;--text-inv:#fff;--text-muted:#666;--text-subtle:#999;
+--brand-green:#49C5B6;--brand-green-light:#D3FA99;
+--border-light:#E5E5E0;--border-dark:#333;
+--font:'Nunito Sans','Helvetica Neue',Helvetica,Arial,sans-serif;
+--max-w:1200px;--gutter:24px;--section-py:100px;
+--radius-pill:100px;--radius-lg:12px;--radius-md:8px;
+--shadow-md:0 2px 12px rgba(0,0,0,.06);--shadow-lg:0 4px 24px rgba(0,0,0,.10);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);font-size:16px;line-height:1.65;color:var(--text-primary);background:var(--bg-primary);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 var(--gutter)}
+.overline{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 40px;border-radius:var(--radius-pill);font-size:16px;font-weight:700;letter-spacing:.03em;cursor:pointer;border:none;transition:transform .2s,box-shadow .2s}
+.btn-primary{background:var(--brand-green);color:#fff}
+.btn-primary:hover{transform:scale(1.02);box-shadow:var(--shadow-lg)}
+.btn-white{background:#fff;color:#000}
+.btn-white:hover{transform:scale(1.02);box-shadow:var(--shadow-lg)}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:background .3s,box-shadow .3s}
+.nav.scrolled{background:rgba(252,252,247,.95);backdrop-filter:blur(12px);box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px;max-width:var(--max-w);margin:0 auto;padding:0 var(--gutter)}
+.nav-logo{font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.nav.scrolled .nav-logo{color:#000}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.7);transition:color .2s}
+.nav.scrolled .nav-links a{color:var(--text-muted)}
+.nav-links a:hover{color:#fff}
+.nav.scrolled .nav-links a:hover{color:#000}
+.nav-cta{padding:10px 24px;font-size:13px}
+
+/* HERO */
+.hero{background:var(--bg-dark);color:var(--text-inv);padding:140px 0 100px;min-height:90vh;display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero-subtitle{font-size:18px;color:#ccc;line-height:1.6;margin:20px 0 24px}
+.hero h1{font-size:48px;font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.hero-price{font-size:20px;margin-bottom:28px}
+.hero-price del{color:var(--text-subtle);font-weight:400}
+.hero-price strong{color:var(--brand-green);font-size:28px}
+.hero-price .code{font-size:14px;color:var(--brand-green);font-weight:500}
+.hero-trust{margin-top:20px;font-size:14px;color:#aaa}
+.hero-trust span{color:#FFB300}
+.hero-img{text-align:center}
+.hero-img img{max-height:520px;margin:0 auto;border-radius:var(--radius-md)}
+
+/* SOCIAL PROOF */
+.social-proof{background:var(--bg-primary);border-top:1px solid var(--border-light);border-bottom:1px solid var(--border-light);padding:28px 0}
+.social-proof-inner{display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap}
+.social-proof-label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
+.social-proof-logos{display:flex;gap:40px;flex-wrap:wrap;align-items:center}
+.social-proof-logos span{font-size:15px;font-weight:700;color:#999;letter-spacing:.02em}
+
+/* BENEFITS */
+.benefits{background:var(--bg-primary);padding:var(--section-py) 0}
+.section-heading{text-align:center;margin-bottom:64px}
+.section-heading h2{font-size:36px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.benefits-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.benefit-card{padding:32px;border-radius:var(--radius-lg)}
+.benefit-card:hover{background:var(--bg-card)}
+.benefit-icon{width:48px;height:48px;background:var(--brand-green);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-size:22px}
+.benefit-card h3{font-size:20px;font-weight:600;margin-bottom:10px}
+.benefit-card p{font-size:15px;color:var(--text-muted);line-height:1.65}
+
+/* TECH */
+.tech{background:var(--bg-dark);color:var(--text-inv);padding:var(--section-py) 0}
+.tech-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.tech h2{font-size:36px;font-weight:700;line-height:1.15;margin:16px 0 28px}
+.tech p{font-size:17px;color:#ccc;line-height:1.7;margin-bottom:20px}
+.tech-img img{border-radius:var(--radius-lg)}
+
+/* HOW IT WORKS */
+.how{background:var(--bg-primary);padding:var(--section-py) 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:64px}
+.step{text-align:center}
+.step-num{width:60px;height:60px;border-radius:50%;background:var(--brand-green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;margin:0 auto 24px}
+.step img{border-radius:var(--radius-lg);margin-bottom:20px;max-height:260px;margin-left:auto;margin-right:auto}
+.step h3{font-size:20px;font-weight:600;margin-bottom:10px}
+.step p{font-size:15px;color:var(--text-muted);line-height:1.6}
+
+/* CLINICAL */
+.clinical{background:var(--bg-card);padding:var(--section-py) 0}
+.clinical-inner{max-width:800px;margin:0 auto}
+.clinical h2{font-size:36px;font-weight:700;text-align:center;margin-bottom:48px}
+.clinical-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.clinical-text p{font-size:17px;color:var(--text-muted);line-height:1.7;margin-bottom:20px}
+.clinical-text blockquote{border-left:3px solid var(--brand-green);padding-left:20px;margin:24px 0;font-style:italic;color:var(--text-primary);font-size:17px;line-height:1.6}
+.clinical-text .cite{font-size:13px;color:var(--text-subtle);font-style:italic}
+.clinical-img img{border-radius:var(--radius-lg)}
+
+/* REVIEWS */
+.reviews{background:var(--bg-primary);padding:var(--section-py) 0}
+.reviews-header{text-align:center;margin-bottom:48px}
+.reviews-header h2{font-size:36px;font-weight:700}
+.reviews-header .stars{color:#FFB300;font-size:24px;margin:8px 0}
+.reviews-header .count{font-size:15px;color:var(--text-muted)}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review-card{background:#fff;border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-md)}
+.review-card .stars{color:#FFB300;font-size:16px;margin-bottom:12px}
+.review-card .quote{font-size:15px;line-height:1.65;color:var(--text-primary);margin-bottom:16px;font-style:italic}
+.review-card .author{font-size:14px;font-weight:600}
+.review-card .verified{font-size:12px;color:var(--text-muted)}
+.review-card .tag{display:inline-block;margin-top:8px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-green);background:rgba(73,197,182,.1);padding:4px 10px;border-radius:var(--radius-pill)}
+
+/* SPECS */
+.specs{background:var(--bg-primary);padding:var(--section-py) 0}
+.specs-inner{max-width:720px;margin:0 auto}
+.specs h2{font-size:36px;font-weight:700;text-align:center;margin-bottom:48px}
+.accordion-item{border-bottom:1px solid var(--border-light)}
+.accordion-btn{width:100%;background:none;border:none;display:flex;justify-content:space-between;align-items:center;padding:20px 0;cursor:pointer;font-family:var(--font);font-size:18px;font-weight:600;color:var(--text-primary);text-align:left}
+.accordion-btn::after{content:'+';font-size:24px;font-weight:300;transition:transform .3s}
+.accordion-item.open .accordion-btn::after{transform:rotate(45deg)}
+.accordion-content{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.accordion-item.open .accordion-content{max-height:500px}
+.accordion-content p{padding:0 0 20px;font-size:15px;color:var(--text-muted);line-height:1.65}
+
+/* BRAND */
+.brand{position:relative;padding:var(--section-py) 0;color:#fff;overflow:hidden}
+.brand-bg{position:absolute;inset:0;z-index:0}
+.brand-bg img{width:100%;height:100%;object-fit:cover}
+.brand-overlay{position:absolute;inset:0;background:rgba(0,0,0,.65);z-index:1}
+.brand-content{position:relative;z-index:2;max-width:680px;margin:0 auto;text-align:center;padding:0 var(--gutter)}
+.brand h2{font-size:36px;font-weight:700;margin-bottom:28px}
+.brand p{font-size:17px;line-height:1.7;color:#ddd;margin-bottom:20px}
+
+/* COMPARISON */
+.compare{background:var(--bg-dark);color:var(--text-inv);padding:var(--section-py) 0}
+.compare h2{font-size:36px;font-weight:700;text-align:center;margin-bottom:48px}
+.compare-table{width:100%;border-collapse:collapse;font-size:14px}
+.compare-table th,.compare-table td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--border-dark)}
+.compare-table th{font-weight:600;color:var(--text-subtle);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.compare-table td:first-child{font-weight:500;color:#ccc}
+.compare-table td:nth-child(2){color:var(--brand-green);font-weight:600}
+.compare-table .check{color:var(--brand-green)}
+.compare-table .cross{color:#666}
+
+/* FAQ */
+.faq{background:var(--bg-primary);padding:var(--section-py) 0}
+.faq-inner{max-width:720px;margin:0 auto}
+.faq h2{font-size:36px;font-weight:700;text-align:center;margin-bottom:48px}
+
+/* FINAL CTA */
+.final-cta{background:var(--brand-green);color:#fff;padding:var(--section-py) 0;text-align:center}
+.final-cta h2{font-size:40px;font-weight:700;margin-bottom:16px}
+.final-cta .sub{font-size:17px;margin-bottom:40px;opacity:.9}
+.pricing-options{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:32px}
+.price-card{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:var(--radius-lg);padding:24px 28px;min-width:220px;text-align:center;transition:transform .2s}
+.price-card:hover{transform:translateY(-4px)}
+.price-card .label{font-size:14px;font-weight:600;margin-bottom:8px}
+.price-card del{font-size:14px;opacity:.6}
+.price-card .price{font-size:28px;font-weight:800;margin:4px 0 12px}
+.price-card .badge{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--brand-green-light);color:#000;padding:4px 12px;border-radius:var(--radius-pill);display:inline-block;margin-bottom:12px}
+.price-card .btn-white{padding:12px 28px;font-size:14px}
+.trust-line{font-size:14px;opacity:.8;margin-top:20px}
+
+/* FOOTER */
+footer{background:var(--bg-dark);color:#999;padding:60px 0 24px}
+.footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-bottom:48px}
+.footer-grid h4{color:#fff;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.footer-grid ul{list-style:none}
+.footer-grid li{margin-bottom:10px}
+.footer-grid a{font-size:14px;color:#999;transition:color .2s}
+.footer-grid a:hover{color:#fff}
+.footer-bottom{border-top:1px solid var(--border-dark);padding-top:20px;font-size:13px;text-align:center}
+
+/* MOBILE */
+@media(max-width:767px){
+:root{--section-py:64px;--gutter:16px}
+.nav-links{display:none}
+.hero{padding:100px 0 64px;min-height:auto}
+.hero-grid{grid-template-columns:1fr;gap:32px}
+.hero h1{font-size:32px}
+.hero-img{order:-1}
+.hero-img img{max-height:320px}
+.benefits-grid{grid-template-columns:1fr}
+.tech-grid{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr;gap:48px}
+.review-grid{grid-template-columns:1fr}
+.clinical-grid{grid-template-columns:1fr}
+.compare-table{font-size:12px}
+.compare-table th,.compare-table td{padding:10px 8px}
+.pricing-options{flex-direction:column;align-items:center}
+.footer-grid{grid-template-columns:1fr 1fr}
+.section-heading h2,.tech h2,.clinical h2,.reviews-header h2,.specs h2,.faq h2,.compare h2{font-size:28px}
+.final-cta h2{font-size:30px}
+}
+@media(min-width:768px) and (max-width:1023px){
+.hero-grid{grid-template-columns:1fr 1fr;gap:32px}
+.hero h1{font-size:38px}
+.benefits-grid{grid-template-columns:repeat(2,1fr)}
+.review-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* SCROLL ANIMATIONS */
+.fade-up{opacity:0;transform:translateY(20px);transition:opacity .6s ease-out,transform .6s ease-out}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Balance Tracker™ Smart Body Composition Scale","brand":{"@type":"Brand","name":"Little Miss Mineral"},"description":"13 body composition metrics. Dual-frequency BIA. No subscriptions. Designed for women 40+.","offers":{"@type":"AggregateOffer","lowPrice":"66.75","highPrice":"164.25","priceCurrency":"USD"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"2400"}}
+</script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+<div class="nav-inner">
+<a href="#" class="nav-logo">Little Miss Mineral</a>
+<ul class="nav-links">
+<li><a href="#benefits">Shop</a></li>
+<li><a href="#clinical">Science</a></li>
+<li><a href="#brand-story">About</a></li>
+<li><a href="#reviews">Reviews</a></li>
+</ul>
+<a href="https://orthocliner.myshopify.com/cart/48040394162331:1?discount=SECRET25" class="btn btn-primary nav-cta">Shop Now</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<div class="hero-grid">
+<div class="hero-text">
+<p class="overline">BALANCE TRACKER™ SMART SCALE</p>
+<h1>See Your Body's Story. Not Just a Number.</h1>
+<p class="hero-subtitle">Dual-frequency body composition analysis. 13 metrics. No subscriptions. Designed for women navigating hormonal change.</p>
+<div class="hero-price">
+<del>$89</del> <strong>$66.75</strong> <span class="code">with code SECRET25</span>
+</div>
+<a href="https://orthocliner.myshopify.com/cart/48040394162331:1?discount=SECRET25" class="btn btn-primary">Shop Now →</a>
+<p class="hero-trust"><span>★★★★★</span> 2,400+ Verified Reviews</p>
+</div>
+<div class="hero-img">
+<img src="images/PDP_HERO.png" alt="Balance Tracker™ Smart Body Composition Scale" width="600" height="600" loading="eager">
+</div>
+</div>
+</div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section class="social-proof">
+<div class="container">
+<div class="social-proof-inner">
+<span class="social-proof-label">Featured In</span>
+<div class="social-proof-logos">
+<span>Well+Good</span>
+<span>Healthline</span>
+<span>Women's Health</span>
+<span>Real Simple</span>
+<span>The Strategist</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits" id="benefits">
+<div class="container">
+<div class="section-heading fade-up">
+<h2>What Your Bathroom Scale Can't Tell You</h2>
+</div>
+<div class="benefits-grid">
+<div class="benefit-card fade-up">
+<div class="benefit-icon">📊</div>
+<h3>Body Fat Tracking</h3>
+<p>See actual fat percentage — not just total weight. Understand what's changing beneath the surface during perimenopause and beyond.</p>
+</div>
+<div class="benefit-card fade-up">
+<div class="benefit-icon">💪</div>
+<h3>Muscle Mass Monitoring</h3>
+<p>Detect muscle loss early — the hidden driver behind slowed metabolism, joint fatigue, and clothes fitting differently despite the same number on the scale.</p>
+</div>
+<div class="benefit-card fade-up">
+<div class="benefit-icon">🛡️</div>
+<h3>Visceral Fat Index</h3>
+<p>Track the deep abdominal fat linked to cardiovascular risk. The metric your doctor checks but your bathroom scale ignores.</p>
+</div>
+<div class="benefit-card fade-up">
+<div class="benefit-icon">💧</div>
+<h3>Hydration Balance</h3>
+<p>Distinguish real weight change from water retention. Stop letting daily fluctuations of 2-4 lbs control your morning.</p>
+</div>
+<div class="benefit-card fade-up">
+<div class="benefit-icon">🦴</div>
+<h3>Bone Density Estimate</h3>
+<p>Monitor bone mass trends as estrogen declines. A baseline you can share with your healthcare provider during DEXA discussions.</p>
+</div>
+<div class="benefit-card fade-up">
+<div class="benefit-icon">🔥</div>
+<h3>Metabolic Rate</h3>
+<p>See how many calories your body burns at rest — and how that number shifts with muscle loss, aging, and hormonal change. Data, not guesswork.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TECH -->
+<section class="tech">
+<div class="container">
+<div class="tech-grid">
+<div class="tech-text fade-up">
+<p class="overline">DUAL-FREQUENCY BIA TECHNOLOGY</p>
+<h2>The Science Behind the Number</h2>
+<p>Traditional bathroom scales measure one thing: gravitational force. They cannot distinguish between a pound of muscle and a pound of fat. That's why the number moves — or doesn't — in ways that feel random and punishing.</p>
+<p>Balance Tracker™ uses dual-frequency bioelectrical impedance analysis (BIA) at both 5 kHz and 50 kHz. A safe, imperceptible electrical signal passes through your body. Because muscle, fat, water, and bone conduct electricity at different rates, the scale separates total weight into its actual components.</p>
+<p>The dual-frequency approach matters. Single-frequency scales estimate visceral fat poorly and struggle with hydration variability. By measuring at two frequencies, Balance Tracker™ reads both intracellular and extracellular water — improving accuracy for body fat and muscle mass by up to 30% compared to single-frequency devices.</p>
+<p>The result: you see what's actually happening. Not an approximation. Not a guess dressed up as data.</p>
+</div>
+<div class="tech-img fade-up">
+<img src="images/PDP_TECH_DIAGRAM.png" alt="Dual-frequency BIA technology diagram" width="500" height="500" loading="lazy">
+</div>
+</div>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how">
+<div class="container">
+<div class="section-heading fade-up">
+<h2>Three Steps. Five Minutes. Complete Clarity.</h2>
+</div>
+<div class="steps">
+<div class="step fade-up">
+<div class="step-num">01</div>
+<img src="images/PDP_STEP1.png" alt="Step on the scale barefoot" width="400" height="300" loading="lazy">
+<h3>Step On Barefoot</h3>
+<p>The tempered glass platform reads 13 body composition metrics in under 8 seconds. No buttons. No setup each time.</p>
+</div>
+<div class="step fade-up">
+<div class="step-num">02</div>
+<img src="images/PDP_STEP2.png" alt="Phone syncing with scale" width="400" height="300" loading="lazy">
+<h3>Open the App</h3>
+<p>Balance Tracker™ syncs instantly via Bluetooth to the free LMM Wellness app. Compatible with Apple Health, Google Fit, and Fitbit. No subscription. Ever.</p>
+</div>
+<div class="step fade-up">
+<div class="step-num">03</div>
+<img src="images/PDP_STEP3.png" alt="Trend chart on phone" width="400" height="300" loading="lazy">
+<h3>Track Your Trends</h3>
+<p>View weekly and monthly trend lines for every metric. See which direction your muscle mass, body fat, and hydration are actually moving — not just today's snapshot.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CLINICAL -->
+<section class="clinical" id="clinical">
+<div class="container">
+<div class="clinical-inner">
+<h2 class="fade-up">Why Body Composition Changes After 40</h2>
+<div class="clinical-grid">
+<div class="clinical-text fade-up">
+<p>Between ages 40 and 60, women lose an average of 1% of muscle mass per year — a process called sarcopenia. Simultaneously, declining estrogen triggers fat redistribution toward the midsection and increases visceral fat storage.</p>
+<p>Here's what that looks like on a regular bathroom scale: nothing. Or a slow, confusing upward drift that doesn't match your effort.</p>
+<blockquote>Here's what it looks like on Balance Tracker™: "You lost 2.1 lbs of muscle over 6 months. You gained 3.4 lbs of fat. Your total weight changed by 1.3 lbs."</blockquote>
+<p>That's the difference between data that defeats you and data that directs you.</p>
+<p>A 2023 study in <em>Menopause: The Journal of the North American Menopause Society</em> found that women who tracked body composition (not just weight) during perimenopause were 2.4x more likely to maintain muscle mass through targeted resistance training and protein adjustments.</p>
+<p>Tracking isn't obsession. It's the opposite of obsession — it replaces anxiety with information.</p>
+</div>
+<div class="clinical-img fade-up">
+<img src="images/PDP_CLINICAL.png" alt="Regular scale vs Balance Tracker comparison infographic" width="400" height="400" loading="lazy">
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+<div class="container">
+<div class="reviews-header fade-up">
+<h2>What Women Like You Are Saying</h2>
+<div class="stars">★★★★★</div>
+<p class="count">4.7/5.0 — 2,400+ Verified Reviews</p>
+</div>
+<div class="review-grid">
+<div class="review-card fade-up">
+<div class="stars">★★★★★</div>
+<p class="quote">"I've been in perimenopause for two years and nothing made sense — I was exercising more than ever and gaining weight. This scale showed me I'd lost 4 lbs of muscle. I adjusted my protein intake and started seeing my muscle mass trend back up within 8 weeks."</p>
+<p class="author">Karen M., 51</p>
+<p class="verified">Verified Buyer</p>
+<span class="tag">Muscle Mass</span>
+</div>
+<div class="review-card fade-up">
+<div class="stars">★★★★★</div>
+<p class="quote">"I was terrified of scales. Literally hadn't weighed myself in 3 years. My daughter bought me this and I'm so glad she did. Seeing the breakdown — fat, muscle, water — takes the emotional charge out of it. It's just data."</p>
+<p class="author">Diane R., 54</p>
+<p class="verified">Verified Buyer</p>
+<span class="tag">Body Composition</span>
+</div>
+<div class="review-card fade-up">
+<div class="stars">★★★★★</div>
+<p class="quote">"Switched from Withings Body Comp. Same accuracy, no subscription fee, and the app doesn't try to sell me things. That's it. That's the review."</p>
+<p class="author">Lisa T., 47</p>
+<p class="verified">Verified Buyer</p>
+<span class="tag">No Subscriptions</span>
+</div>
+<div class="review-card fade-up">
+<div class="stars">★★★★☆</div>
+<p class="quote">"Setup took about 3 minutes. App is clean and simple. My only note is I wish the display showed body fat % directly on the scale screen, not just in the app. But honestly, I always check the app anyway."</p>
+<p class="author">Megan S., 49</p>
+<p class="verified">Verified Buyer</p>
+<span class="tag">Easy Setup</span>
+</div>
+<div class="review-card fade-up">
+<div class="stars">★★★★★</div>
+<p class="quote">"My doctor told me 'menopause weight gain is normal' and offered nothing else. This scale gave me the data to have a real conversation. I brought my 3-month muscle mass trend to my next appointment and we actually made a plan together."</p>
+<p class="author">Sharon K., 56</p>
+<p class="verified">Verified Buyer</p>
+<span class="tag">Health Tracking</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SPECS -->
+<section class="specs">
+<div class="container">
+<div class="specs-inner">
+<h2 class="fade-up">What's Inside</h2>
+<div class="accordion fade-up">
+<div class="accordion-item">
+<button class="accordion-btn">13 Body Metrics</button>
+<div class="accordion-content"><p>Weight | Body Fat % | Muscle Mass | Visceral Fat Index | Water % | Bone Mass | BMI | Basal Metabolic Rate | Protein % | Skeletal Muscle | Subcutaneous Fat | Body Age | Metabolic Age</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">Dual-Frequency BIA</button>
+<div class="accordion-content"><p>Measures at 5 kHz + 50 kHz for improved accuracy over single-frequency scales. Reads intracellular and extracellular water separately for better body fat and muscle mass estimation.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">Connectivity</button>
+<div class="accordion-content"><p>Bluetooth 5.0 | Compatible with Apple Health, Google Fit, Fitbit | Free LMM Wellness app (iOS + Android) | No subscription required</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">Hardware</button>
+<div class="accordion-content"><p>12" × 12" tempered glass platform | LED display | Supports up to 400 lbs | 4 high-precision sensors | Auto-on/auto-off | 8 user profiles</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">Battery & Durability</button>
+<div class="accordion-content"><p>4 AAA batteries included | 18-month battery life | Anti-slip feet | IPX4 splash-resistant</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- BRAND STORY -->
+<section class="brand" id="brand-story">
+<div class="brand-bg"><img src="images/PDP_LIFESTYLE.png" alt="Woman in modern bathroom" width="1600" height="800" loading="lazy"></div>
+<div class="brand-overlay"></div>
+<div class="brand-content fade-up">
+<h2>Built for Bodies That Are Changing</h2>
+<p>Little Miss Mineral exists for one reason: women over 40 deserve health tools designed for them — not repurposed fitness gadgets with pink packaging.</p>
+<p>Balance Tracker™ was developed with input from women's health practitioners, registered dietitians specializing in menopause nutrition, and over 500 women in perimenopause and postmenopause who told us exactly what they needed: clarity without judgment, data without subscriptions, and a tool that respects their intelligence.</p>
+<p>Your body is doing something extraordinary. It deserves a scale that can keep up.</p>
+</div>
+</section>
+
+<!-- COMPARISON -->
+<section class="compare">
+<div class="container">
+<h2 class="fade-up">How Balance Tracker™ Compares</h2>
+<div style="overflow-x:auto" class="fade-up">
+<table class="compare-table">
+<thead>
+<tr><th>Feature</th><th>Balance Tracker™</th><th>Withings Body Comp</th><th>Eufy P2 Pro</th><th>Renpho Elis 1</th></tr>
+</thead>
+<tbody>
+<tr><td>Price</td><td>$66.75*</td><td>$229.95</td><td>$69.99</td><td>$39.99</td></tr>
+<tr><td>Subscription Required</td><td class="check">No — Never</td><td>Withings+ ($9.95/mo)</td><td>No</td><td>No</td></tr>
+<tr><td>Dual-Frequency BIA</td><td class="check">✓</td><td class="check">✓</td><td class="cross">✗</td><td class="cross">✗</td></tr>
+<tr><td>Body Metrics</td><td>13</td><td>17</td><td>16</td><td>13</td></tr>
+<tr><td>Privacy-First</td><td class="check">✓</td><td class="cross">✗</td><td class="cross">Unclear</td><td class="cross">✗</td></tr>
+<tr><td>Battery Life</td><td>18 months</td><td>18 months</td><td>6 months</td><td>18 months</td></tr>
+<tr><td>Platform Size</td><td>12" × 12"</td><td>12.8" × 12.8"</td><td>11" × 11"</td><td>11" × 11"</td></tr>
+<tr><td>Designed for Women 40+</td><td class="check">✓</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td></tr>
+<tr><td>Display</td><td>High-contrast LED</td><td>Color LCD</td><td>LED</td><td>Red LED (poor)</td></tr>
+</tbody>
+</table>
+</div>
+<p style="text-align:center;color:#999;font-size:13px;margin-top:16px">*With code SECRET25 at checkout</p>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+<div class="container">
+<div class="faq-inner">
+<h2 class="fade-up">Frequently Asked Questions</h2>
+<div class="accordion fade-up">
+<div class="accordion-item">
+<button class="accordion-btn">Is the BIA measurement safe?</button>
+<div class="accordion-content"><p>Yes. Bioelectrical impedance analysis uses an extremely low, imperceptible electrical signal — similar to what's used in medical-grade body composition analyzers. It is not recommended for individuals with pacemakers, defibrillators, or during pregnancy.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">Do I need a subscription to use all the features?</button>
+<div class="accordion-content"><p>No. Every feature — all 13 metrics, trend tracking, multi-user profiles, Apple Health sync — is included with your purchase. No subscription. No in-app purchases. No paywalls. Ever.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">How accurate is body fat percentage from a home scale?</button>
+<div class="accordion-content"><p>Dual-frequency BIA scales like Balance Tracker™ are accurate to within ±3-4% of DEXA scans for body fat percentage. The real value isn't absolute accuracy — it's trend accuracy. When you track the same metric, under the same conditions, over weeks and months, you see reliable directional change.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">What if I just want to see my weight?</button>
+<div class="accordion-content"><p>The LED display shows your weight in pounds or kilograms every time you step on. No app required for basic weighing. The app unlocks the full 13-metric breakdown and historical trends.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">Can multiple people use the same scale?</button>
+<div class="accordion-content"><p>Yes. Balance Tracker™ supports up to 8 user profiles. The scale auto-recognizes returning users based on historical data. Each profile's data is private and only visible in their connected app.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">How does it sync with my phone?</button>
+<div class="accordion-content"><p>Open the free LMM Wellness app, step on the scale, and your data syncs via Bluetooth within 3 seconds. The app also pushes data to Apple Health, Google Fit, or Fitbit if you've enabled those integrations.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">What's your return policy?</button>
+<div class="accordion-content"><p>60-day satisfaction guarantee. If Balance Tracker™ doesn't change the way you understand your body, return it for a full refund. No questions. No restocking fees.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">Is my data private?</button>
+<div class="accordion-content"><p>Your body composition data is stored locally on your phone and encrypted. We do not sell, share, or monetize your health data. Period. No third-party analytics. No ad targeting. Your data is yours.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">Why is this better than my Apple Watch for body tracking?</button>
+<div class="accordion-content"><p>Apple Watch excels at activity tracking — steps, heart rate, workout duration. It cannot measure body composition. It doesn't know your body fat percentage, muscle mass, or visceral fat. Balance Tracker™ fills that gap with the one metric category wearables miss entirely.</p></div>
+</div>
+<div class="accordion-item">
+<button class="accordion-btn">Is this just for women?</button>
+<div class="accordion-content"><p>Balance Tracker™ is designed with women 40+ in mind — the language, the app experience, and the marketing all reflect that. But the hardware and BIA technology work accurately for all adults. Men, younger women, and older adults will get the same precise measurements.</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+<div class="container">
+<h2 class="fade-up">Your Body Is Telling a Story. Start Listening.</h2>
+<p class="sub fade-up">13 body composition metrics. No subscriptions. 60-day money-back guarantee. Free shipping on 3-packs.</p>
+<div class="pricing-options fade-up">
+<div class="price-card">
+<div class="label">1 Scale</div>
+<del>$89</del>
+<div class="price">$66.75</div>
+<a href="https://orthocliner.myshopify.com/cart/48040394162331:1?discount=SECRET25" class="btn btn-white">Shop Now</a>
+</div>
+<div class="price-card">
+<div class="label">2 Scales</div>
+<span class="badge">★ Most Popular</span>
+<del>$159</del>
+<div class="price">$119.25</div>
+<a href="https://orthocliner.myshopify.com/cart/48040394195099:1?discount=SECRET25" class="btn btn-white">Shop Now</a>
+</div>
+<div class="price-card">
+<div class="label">3 Scales</div>
+<span class="badge">★ Best Value + Free Ship</span>
+<del>$219</del>
+<div class="price">$164.25</div>
+<a href="https://orthocliner.myshopify.com/cart/48040394227867:1?discount=SECRET25" class="btn btn-white">Shop Now</a>
+</div>
+</div>
+<p class="trust-line fade-up">60-Day Money-Back Guarantee | Free Returns | Encrypted Data</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h4>Shop</h4>
+<ul>
+<li><a href="#">Balance Tracker™</a></li>
+<li><a href="#">All Products</a></li>
+<li><a href="#">Gift Cards</a></li>
+</ul>
+</div>
+<div>
+<h4>Learn</h4>
+<ul>
+<li><a href="#">How BIA Works</a></li>
+<li><a href="#">Body Composition 101</a></li>
+<li><a href="#">Menopause & Muscle</a></li>
+</ul>
+</div>
+<div>
+<h4>Company</h4>
+<ul>
+<li><a href="#">About LMM</a></li>
+<li><a href="#">Our Mission</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4>Support</h4>
+<ul>
+<li><a href="#">FAQ</a></li>
+<li><a href="#">Shipping & Returns</a></li>
+<li><a href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+© 2026 Little Miss Mineral. All rights reserved. | Terms | Privacy
+</div>
+</div>
+</footer>
+
+<script>
+// Sticky nav
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>50)});
+
+// Accordion
+document.querySelectorAll('.accordion-btn').forEach(btn=>{
+btn.addEventListener('click',()=>{
+const item=btn.parentElement;
+item.classList.toggle('open');
+})
+});
+
+// Scroll animations
+const obs=new IntersectionObserver((entries)=>{
+entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})
+},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
